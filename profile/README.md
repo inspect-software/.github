@@ -7,7 +7,7 @@ versioned methodology — maintainability, engineering quality, security
 posture, ecosystem adoption, and governance. The method is published, the
 weights are published, and no repository can pay for a better result.
 
-**[inspect.software](https://inspect.software)** · over **57,000
+**[inspect.software](https://inspect.software)** · over **60,000
 repositories** inspected across nine package ecosystems — npm, PyPI,
 Packagist, crates.io, RubyGems, Hex, NuGet, the Go module proxy, and
 Maven Central.
